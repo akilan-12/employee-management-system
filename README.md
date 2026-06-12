@@ -1,74 +1,115 @@
-<<<<<<< HEAD
-# Getting Started with Create React App
+# Employee Management System
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack Employee Management System developed to manage employee details efficiently. This project provides CRUD (Create, Read, Update, Delete) operations for managing employee records with a RESTful backend API.
 
-## Available Scripts
+## 🚀 Features
 
-In the project directory, you can run:
+* Add new employees
+* View all employees
+* View employee details by ID
+* Update employee information
+* Delete employee records
+* REST API based backend
+* Database integration using JPA/Hibernate
 
-### `npm start`
+## 🛠️ Technologies Used
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Backend
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+* Java
+* Spring Boot
+* Spring Data JPA
+* Hibernate
+* REST API
 
-### `npm test`
+### Database
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+* MySQL
 
-### `npm run build`
+### Tools
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+* Maven
+* Postman
+* Git & GitHub
+* IntelliJ IDEA / Eclipse
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 📂 Project Structure
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```
+employee-management-system
+│
+├── src/main/java
+│   ├── controller
+│   ├── service
+│   ├── repository
+│   └── entity
+│
+├── src/main/resources
+│   └── application.properties
+│
+└── pom.xml
+```
 
-### `npm run eject`
+## ⚙️ Setup and Installation
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Clone the repository
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+git clone https://github.com/akilan-12/employee-management-system.git
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Navigate to project folder
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+cd employee-management-system
+```
 
-## Learn More
+### Configure Database
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Update `application.properties`:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```
+spring.datasource.url=jdbc:mysql://localhost:3306/employee_db
+spring.datasource.username=your_username
+spring.datasource.password=your_password
+```
 
-### Code Splitting
+### Run the application
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Using Maven:
 
-### Analyzing the Bundle Size
+```bash
+mvn spring-boot:run
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+The application will start at:
 
-### Making a Progressive Web App
+```
+http://localhost:8080
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 🔗 API Endpoints
 
-### Advanced Configuration
+| Method | Endpoint        | Description        |
+| ------ | --------------- | ------------------ |
+| GET    | /employees      | Get all employees  |
+| GET    | /employees/{id} | Get employee by ID |
+| POST   | /employees      | Add new employee   |
+| PUT    | /employees/{id} | Update employee    |
+| DELETE | /employees/{id} | Delete employee    |
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 📌 Future Enhancements
 
-### Deployment
+* Add authentication and authorization
+* Add React frontend
+* Deploy application to cloud
+* Add pagination and sorting
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 👨‍💻 Author
 
-### `npm run build` fails to minify
+**Akilan**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-=======
-# employee-management-system
->>>>>>> 87aa5c4113799e48ce980921eabca3f908044b90
+BCA Graduate | Java Full Stack Developer
+
+Skills:
+Java | Spring Boot | REST API | MySQL | React | JavaScript
